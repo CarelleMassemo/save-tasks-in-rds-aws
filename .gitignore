@@ -4,7 +4,25 @@ target/
 !**/src/main/**/target/
 !**/src/test/**/target/
 
-### STS ###
+### Terraform (Secrets, State & Binaires lourds) ###
+terraform/.terraform/
+terraform/*.tfstate
+terraform/*.tfstate.*
+terraform/terraform.tfvars
+terraform/.terraform.lock.hcl
+
+### Secrets & Ansible ###
+*.pem
+*.key
+ansible/inventory.ini
+*.env
+
+### IDEs (IntelliJ, VS Code, STS, NetBeans) ###
+.idea/
+*.iws
+*.iml
+*.ipr
+.vscode/
 .apt_generated
 .classpath
 .factorypath
