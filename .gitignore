@@ -18,7 +18,19 @@ target/
 *.iws
 *.iml
 *.ipr
-.env
+*.env
+
+# Clés SSH et secrets
+*.pem
+*.key
+
+# Inventaire Ansible généré
+ansible/inventory.ini
+
+# Terraform state local
+terraform/*.tfstate
+terraform/*.tfstate.backup
+terraform/terraform.tfvars
 
 ### NetBeans ###
 /nbproject/private/
