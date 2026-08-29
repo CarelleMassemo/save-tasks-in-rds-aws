@@ -1,10 +1,33 @@
 HELP.md
+
+### Java & Maven ###
 target/
+*.class
+*.jar
+*.war
 .mvn/wrapper/maven-wrapper.jar
 !**/src/main/**/target/
 !**/src/test/**/target/
 
-### STS ###
+### Terraform (Secrets, State & Binaires lourds) ###
+terraform/.terraform/
+terraform/*.tfstate
+terraform/*.tfstate.*
+terraform/terraform.tfvars
+terraform/.terraform.lock.hcl
+
+### Secrets & Ansible ###
+*.pem
+*.key
+ansible/inventory.ini
+*.env
+
+### IDEs (IntelliJ, VS Code, STS, NetBeans) ###
+.idea/
+*.iws
+*.iml
+*.ipr
+.vscode/
 .apt_generated
 .classpath
 .factorypath
@@ -12,27 +35,6 @@ target/
 .settings
 .springBeans
 .sts4-cache
-
-### IntelliJ IDEA ###
-.idea
-*.iws
-*.iml
-*.ipr
-*.env
-
-# Clés SSH et secrets
-*.pem
-*.key
-
-# Inventaire Ansible généré
-ansible/inventory.ini
-
-# Terraform state local
-terraform/*.tfstate
-terraform/*.tfstate.backup
-terraform/terraform.tfvars
-
-### NetBeans ###
 /nbproject/private/
 /nbbuild/
 /dist/
@@ -41,6 +43,3 @@ terraform/terraform.tfvars
 build/
 !**/src/main/**/build/
 !**/src/test/**/build/
-
-### VS Code ###
-.vscode/
