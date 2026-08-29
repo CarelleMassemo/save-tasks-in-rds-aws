@@ -1,10 +1,5 @@
 HELP.md
-
-### Java & Maven ###
 target/
-*.class
-*.jar
-*.war
 .mvn/wrapper/maven-wrapper.jar
 !**/src/main/**/target/
 !**/src/test/**/target/
@@ -35,6 +30,15 @@ ansible/inventory.ini
 .settings
 .springBeans
 .sts4-cache
+
+### IntelliJ IDEA ###
+.idea
+*.iws
+*.iml
+*.ipr
+.env
+
+### NetBeans ###
 /nbproject/private/
 /nbbuild/
 /dist/
@@ -43,3 +47,6 @@ ansible/inventory.ini
 build/
 !**/src/main/**/build/
 !**/src/test/**/build/
+
+### VS Code ###
+.vscode/
